@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aristotle>
+  <about>
+    <headline>Aristotle</headline>
+    <topic>About</topic>
+    <description>In the Poetics, Aristotle examines how Greek tragedy is built and how it arouses pity and fear. He gives priority to plot: the arrangement of actions matters more than a collection of interesting incidents or speeches.
+
+Aristotle says that a complete action has a beginning, a middle, and an end. His terms prologue, episode, and exodos describe parts of Greek tragedy in relation to the chorus. They should not be treated as equivalents of three modern screenplay acts.
+
+&lt;b&gt;Source:&lt;/b&gt; &lt;a href="https://classics.mit.edu/Aristotle/poetics.2.2.html"&gt;Aristotle, Poetics&lt;/a&gt;</description>
+  </about>
+  <prolog>
+    <headline>Aristotle</headline>
+    <topic>Prologue</topic>
+    <description>The prologue is the part of a Greek tragedy before the chorus first enters. It can establish relationships, an immediate problem, or relevant events from the past. Its defining feature in the Poetics is its position before the first choral entry, regardless of how much background it gives.
+
+&lt;b&gt;Source:&lt;/b&gt; &lt;a href="https://classics.mit.edu/Aristotle/poetics.2.2.html"&gt;Aristotle, Poetics&lt;/a&gt;</description>
+  </prolog>
+  <epeisodion>
+    <headline>Aristotle</headline>
+    <topic>Episode (Epeisodion)</topic>
+    <description>An episode is a section between two complete choral songs. A play can contain several episodes, during which characters act, speak, and change their situation. In a useful comparison with film, examine what each dramatic unit changes before the narrative pauses or shifts perspective.
+
+&lt;b&gt;Source:&lt;/b&gt; &lt;a href="https://classics.mit.edu/Aristotle/poetics.2.2.html"&gt;Aristotle, Poetics&lt;/a&gt;</description>
+  </epeisodion>
+  <exodos>
+    <headline>Aristotle</headline>
+    <topic>Exodos</topic>
+    <description>The exodos is the final section of the tragedy, after which there is no further choral song. It can show the consequences of the decisive action. The term describes a position in the performance, rather than prescribing a particular kind of ending.
+
+&lt;b&gt;Source:&lt;/b&gt; &lt;a href="https://classics.mit.edu/Aristotle/poetics.2.2.html"&gt;Aristotle, Poetics&lt;/a&gt;</description>
+  </exodos>
+  <peripetie>
+    <name>Peripeteia (Reversal)</name>
+    <description>Peripeteia is a reversal in the action: what is being done produces the opposite result. Aristotle gives the example of a messenger who comes to reassure Oedipus about his parentage but instead supplies information that helps expose the truth.
+
+To identify a reversal, ask what outcome the action was meant to bring about and how it produces the opposite. Aristotle values reversals that follow plausibly or necessarily from what came before.
+
+&lt;b&gt;Source:&lt;/b&gt; &lt;a href="https://classics.mit.edu/Aristotle/poetics.2.2.html"&gt;Aristotle, Poetics&lt;/a&gt;</description>
+  </peripetie>
+  <anagnorisis>
+    <name>Anagnorisis (Recognition)</name>
+    <description>Anagnorisis is recognition, a transition from ignorance to knowledge. In Oedipus, the protagonist’s discovery about his identity changes his understanding of actions already taken. Aristotle singles out recognition that coincides with reversal, because the same event can change both what a character knows and what happens next.
+
+&lt;b&gt;Source:&lt;/b&gt; &lt;a href="https://classics.mit.edu/Aristotle/poetics.2.2.html"&gt;Aristotle, Poetics&lt;/a&gt;</description>
+  </anagnorisis>
+</aristotle>

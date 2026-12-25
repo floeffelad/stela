@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Archetypes>
+  <hero>
+    <headline>The Hero</headline>
+    <description>The hero is the figure whose pursuit, choices, and risks organize the journey. Heroism can involve sacrifice, but the role can also be carried by a reluctant, flawed, or morally ambiguous protagonist.
+
+LOOK FOR
+Who makes the consequential choices? What does the pursuit cost them, and what changes in their understanding or behaviour?
+
+Source: Christopher Vogler, The Writer’s Journey, “The Archetypes.”</description>
+  </hero>
+  <allie>
+    <headline>The Ally</headline>
+    <description>An ally supports the hero’s pursuit. Allies can supply skills, companionship, or an outside perspective. They may disagree with the hero and have goals of their own; the support they provide is what defines the role.
+
+LOOK FOR
+What can the hero do with this person that they could not do alone? What does the ally stand to gain or lose?
+
+Source: Christopher Vogler, The Writer’s Journey, “The Archetypes.” In Vogler’s framework, ally is a character function; chapter lists vary by edition.</description>
+  </allie>
+  <shadow>
+    <headline>The Shadow</headline>
+    <description>The shadow gives dramatic form to a destructive force, fear, or disowned trait. It may appear as an antagonist, but it can also be a possibility within the hero. An antagonist can have motives the audience understands without ceasing to threaten the hero’s goal.
+
+LOOK FOR
+Does the opposition mirror something the hero fears becoming? What makes it dangerous?
+
+Source: Christopher Vogler, The Writer’s Journey, “The Archetypes.”</description>
+  </shadow>
+  <shapeshifter>
+    <headline>The Shapeshifter</headline>
+    <description>The shapeshifter introduces uncertainty about intentions, identity, or allegiance. A character may switch sides, or the audience may simply discover that its first impression was wrong. The function can work without a literal transformation.
+
+LOOK FOR
+What did the scene lead us to believe about this character? What new detail makes us reconsider?
+
+Source: Christopher Vogler, The Writer’s Journey, “The Archetypes.”</description>
+  </shapeshifter>
+  <trickster>
+    <headline>The Trickster</headline>
+    <description>The trickster disrupts an established order through wit, irreverence, or mischief. The disruption may expose hypocrisy, release tension, or force the hero to improvise. Comic relief is one possible effect.
+
+LOOK FOR
+Which rule or assumption is overturned? What changes because someone refuses to take it seriously?
+
+Source: Christopher Vogler, The Writer’s Journey, “The Archetypes.”</description>
+  </trickster>
+  <herald>
+    <headline>The Herald</headline>
+    <description>The herald brings a challenge or announces change. A messenger can perform this function, but so can a letter, an alarm, or an event. The herald gives the protagonist something to respond to; the decision to act may come later.
+
+LOOK FOR
+How does the call become known, and what makes it difficult to ignore?
+
+Source: Christopher Vogler, The Writer’s Journey, “The Archetypes.”</description>
+  </herald>
+  <threshold>
+    <headline>The Threshold Guardian</headline>
+    <description>The threshold guardian tests readiness for a transition. A guard, rule, institution, or fear can perform this function. Passing the test can require persuasion, knowledge, patience, or a new way of acting.
+
+LOOK FOR
+What boundary is being protected, and what must the hero demonstrate to cross it?
+
+Source: Christopher Vogler, The Writer’s Journey, “The Archetypes.”</description>
+  </threshold>
+  <mentor>
+    <headline>The Mentor</headline>
+    <description>The mentor prepares the hero through training, advice, encouragement, or a gift. A character can perform that function briefly and later take on another role. The important question is what the hero can do with what was learned.
+
+LOOK FOR
+Which later decision or test puts the lesson to use?
+
+Source: Christopher Vogler, The Writer’s Journey, “The Archetypes.”</description>
+  </mentor>
+</Archetypes>

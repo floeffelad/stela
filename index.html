@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stela — Storytelling Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main id="stage" aria-label="Stela — Storytelling Lab">
+    <section id="starter" aria-label="Starter">
+      <audio id="music" src="sounds/Marcus_Obst_-_01_-_Trafic_Tonalit.mp3" preload="auto"></audio>
+      <audio id="rollover" src="sounds/rollOver.mp3" preload="auto"></audio>
+      <svg id="starter-mark" class="art" viewBox="0 0 1280 800" role="img" aria-label="STELA — Storytelling E-Learning App"></svg>
+      <video id="intro" src="video/Intro.mp4" muted playsinline preload="auto" aria-hidden="true"></video>
+      <div class="starter-copy">
+        <button id="enter" type="button">Enter</button>
+      </div>
+      <p class="starter-resolution">Resolution 1280 x 800 or higher recommended</p>
+    </section>
+    <section id="linear" aria-label="Linear Storytelling" hidden>
+      <svg class="art" viewBox="0 0 1280 800" aria-label="Storytelling models"></svg>
+      <div class="film-bar">
+        <label class="film-picker">Movies
+          <select id="film-picker">
+            <option value="silence">The Silence of the Lambs</option>
+            <option value="matrix">The Matrix</option>
+            <option value="pulp">Pulp Fiction</option>
+          </select>
+        </label>
+        <div id="films" aria-label="Film excerpts" tabindex="0"></div>
+      </div>
+    </section>
+    <section id="archetypes" aria-label="Archetypes" hidden>
+      <svg class="art" viewBox="0 0 1280 800" aria-label="Archetype wheel"></svg>
+      <article id="archetype-text">
+        <h1>Archetypes</h1>
+        <p class="archetype-instruction">Select a segment on the wheel or choose a role below.</p>
+        <div id="archetype-choices" aria-label="Archetype roles"></div>
+        <div id="archetype-selection" hidden>
+          <span id="archetype-illustration" aria-hidden="true"></span>
+          <h2 id="archetype-heading"></h2>
+        </div>
+        <div id="archetype-description" tabindex="0" role="region" aria-labelledby="archetype-heading" hidden></div>
+      </article>
+    </section>
+    <section id="nonlinear" aria-label="Nonlinear Storytelling" hidden>
+      <svg class="art" viewBox="0 0 1280 800" aria-label="Pulp Fiction story and plot"></svg>
+    </section>
+    <dialog id="popup" aria-labelledby="popup-title">
+      <header><h1 id="popup-title"></h1><button id="close-popup" type="button" title="Close" aria-label="Close">×</button></header>
+      <div id="popup-content"></div>
+    </dialog>
+  </main>
+</body>
+</html>

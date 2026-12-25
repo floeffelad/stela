@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sequences>
+  <sequence>
+	  <video_url>video/pulpFiction/Prologue.f4v</video_url>
+	  <info> PROLOGUE </info>
+  </sequence>
+  <sequence>
+	  <video_url>video/pulpFiction/PreludeVincentMia.f4v</video_url>
+	  <info> PRELUDE VINCENT AND MARCELLUS WALLACE WIFE </info>
+  </sequence>
+  <sequence>
+	  <video_url>video/pulpFiction/PreludeBonnieSituation.f4v</video_url>
+	  <info> PRELUDE THE BONNIE SITUATION </info>
+  </sequence>
+   <sequence>
+	  <video_url>video/pulpFiction/VincentMia.f4v</video_url>
+	  <info> VINCENT AND MARCELLUS WALLIS WIFE </info>
+  </sequence>
+   <sequence>
+	  <video_url>video/pulpFiction/PreludeGoldWatch1.f4v</video_url>
+	  <info> PRELUDE THE GOLD WATCH 1 </info>
+  </sequence>
+  <sequence>
+	  <video_url>video/pulpFiction/PreludeGoldWatch2.f4v</video_url>
+	  <info> PRELUDE THE GOLD WATCH 2 </info>
+  </sequence>
+   <sequence>
+	  <video_url>video/pulpFiction/TheGoldWatch.f4v</video_url>
+	  <info>THE GOLD WATCH</info>
+  </sequence>
+   <sequence>
+	  <video_url>video/pulpFiction/TheBonnieSituation.f4v</video_url>
+	  <info> THE BONNIE SITUATION </info>
+  </sequence>
+   <sequence>
+	  <video_url>video/pulpFiction/Epilogue.f4v</video_url>
+	  <info> EPILOGUE </info>
+  </sequence>
+</sequences>
